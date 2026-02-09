@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Covid-19</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container" id="con1">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-4 text-center text-lg-start">
+                    <h2 style="vertical-align: middle; font-size: 28px;color: #394B6C;font-weight: 900; display:flex">C
+                        <svg style="width: 8%; vertical-align: -.15em; color: #FF5363;"
+                            class="svg-inline--fa fa-virus fa-w-16" aria-hidden="true" focusable="false"
+                            data-prefix="fas" data-icon="virus" role="img" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 512 512" data-fa-i2svg="">
+                            <path fill="currentColor"
+                                d="M483.55,227.55H462c-50.68,0-76.07-61.27-40.23-97.11L437,115.19A28.44,28.44,0,0,0,396.8,75L381.56,90.22c-35.84,35.83-97.11,10.45-97.11-40.23V28.44a28.45,28.45,0,0,0-56.9,0V50c0,50.68-61.27,76.06-97.11,40.23L115.2,75A28.44,28.44,0,0,0,75,115.19l15.25,15.25c35.84,35.84,10.45,97.11-40.23,97.11H28.45a28.45,28.45,0,1,0,0,56.89H50c50.68,0,76.07,61.28,40.23,97.12L75,396.8A28.45,28.45,0,0,0,115.2,437l15.24-15.25c35.84-35.84,97.11-10.45,97.11,40.23v21.54a28.45,28.45,0,0,0,56.9,0V462c0-50.68,61.27-76.07,97.11-40.23L396.8,437A28.45,28.45,0,0,0,437,396.8l-15.25-15.24c-35.84-35.84-10.45-97.12,40.23-97.12h21.54a28.45,28.45,0,1,0,0-56.89ZM224,272a48,48,0,1,1,48-48A48,48,0,0,1,224,272Zm80,56a24,24,0,1,1,24-24A24,24,0,0,1,304,328Z">
+                            </path>
+                        </svg>
+                        VID <span style="color: #4B6691;">19</span>
+                    </h2>
+                </div>
+                <div class="col-12 col-lg-8">
+                    <ul class="s1">
+                        <li><a style="color: #2a81ea;" href="#home" class="home active">Home</a></li>
+                        <li><a href="#about" class="about">About Corona</a></li>
+                        <li><a href="#symptoms" class="symptoms">Symptoms</a></li>
+                        <li><a href="#prevention" class="prevention">Prevention</a></li>
+                        <!-- <li><a href="#treatment" class="treatment">Treatment</a></li> -->
+                        <!-- <li><a href="#FAQ" class="FAQ">FAQ</a></li>
+                        <li><a href="#news" class="news">News</a></li> -->
+                        <li><a href="#prevention"><button>Do &amp; Don’t</button></a></li>
+                    </ul>
+                </div>
+            </div>
+            <br><br>
+            <div class="row align-items-center" style="margin-top: 40px; position: relative; align-items: center; ">
+                <div class="col-12 col-lg-6" style="justify-items:center;">
+                    <div style="display: flex; position: relative; left:5%; text-align: center;">
+                        <h1 style="font-size: 80px; font-family: 'Oswald', sans-serif; color : #4B6691">CORONA </h1>
+                        <span style="margin-top: 10px;">
+                            <h3 style="font-family: 'Oswald', sans-serif; color :#FF5363">COVID-19</h3>
+                            <h3
+                                style="font-family: 'Oswald', sans-serif; font-weight: bolder; color: #4B6691; font-size: 40px;">
+                                VIRUS</h3>
+                        </span>
+                    </div><br><br>
+                    <p style="width: 80%;">The Coronavirus (COVID-19) was first reported in Wuhan, Hubei, China in
+                        December 2019, the outbreak was later recognized as a pandemic by the World Health Organization
+                        (WHO) on 11 March 2020</p>
+                    <div>
+                        <br><br>
+                        <div class="row" style="text-align: center;">
+                            <div class="col-6">
+                                <a href="#protect"></a>
+                                <button id="btnProt">How to Protect <svg style="width: 8%;"
+                                        class="svg-inline--fa fa-shield-alt fa-w-16" aria-hidden="true"
+                                        focusable="false" data-prefix="fas" data-icon="shield-alt" role="img"
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+                                        <path fill="currentColor"
+                                            d="M466.5 83.7l-192-80a48.15 48.15 0 0 0-36.9 0l-192 80C27.7 91.1 16 108.6 16 128c0 198.5 114.5 335.7 221.5 380.3 11.8 4.9 25.1 4.9 36.9 0C360.1 472.6 496 349.3 496 128c0-19.4-11.7-36.9-29.5-44.3zM256.1 446.3l-.1-381 175.9 73.3c-3.3 151.4-82.1 261.1-175.8 307.7z">
+                                        </path>
+                                    </svg><!-- <i class="fas fa-shield-alt"></i> --></button>
+                            </div>
+                            <div class="col-6" style="align-content: center;">
+                                <a href="#about" id="btnAbo">About COVID-19 <svg
+                                        style="width: 7%; margin-bottom: 4px; margin-left: 5px;"
+                                        class="svg-inline--fa fa-arrow-right fa-w-14" aria-hidden="true"
+                                        focusable="false" data-prefix="far" data-icon="arrow-right" role="img"
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                        <path fill="currentColor"
+                                            d="M218.101 38.101L198.302 57.9c-4.686 4.686-4.686 12.284 0 16.971L353.432 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h341.432l-155.13 155.13c-4.686 4.686-4.686 12.284 0 16.971l19.799 19.799c4.686 4.686 12.284 4.686 16.971 0l209.414-209.414c4.686-4.686 4.686-12.284 0-16.971L235.071 38.101c-4.686-4.687-12.284-4.687-16.97 0z">
+                                        </path>
+                                    </svg><!-- <i class="far fa-arrow-right"></i> --></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <br><br><br>
+                        <div class="row wdr">
+                            <div class="col-4">
+                                <p class="nnum">WORLDWIDE CASES</p>
+                                <p id="casesNumber" class="pnum">8,949,671</p>
+                            </div>
+                            <div class="col-4">
+                            </div>
+                            <div class="col-4">
+                            </div>
+                            <p style="font-style: italic; color : #4B6691">* Last updated: Jan 1, 2022, 09:24 AM
+                                America/Chicago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 text-center"><img style="width : 100%;" src="imgs/header-a.png" alt=""></div>
+            </div>
+        </div>
+    </header>
+    <div class="container AboSec1">
+        <div class="row">
+            <div id="about" class="col-12 col-lg-6">
+                <h5 style="font-size : 16px; font-weight: 600; color: #2aa3f2; letter-spacing: 0.1em">ABOUT THE DISEASE
+                </h5>
+                <h2 style="font-family: 'Oswald', sans-serif;">CORONAVIRUS (COVID-19)</h2><br>
+                <span style="font-weight:bolder;">COVID-19 is a new illness that can affect your lungs and
+                    airways.</span>
+                <p style="font-size:19px;">
+                    It's caused by a virus called coronavirus. It was discovered in December <br> 2019 in Wuhan, Hubei,
+                    China.
+                </p>
+                <br>
+                <p style="font-size: 19px;">Common signs of infection include respiratory symptoms, fever, cough,
+                    shortness of breath and breathing difficulties. In more severe cases, infection can cause pneumonia,
+                    severe acute respiratory syndrome, kidney failure and even death.</p>
+                <p style="font-size: 19px;">Standard recommendations to prevent infection spread include regular hand
+                    washing, covering mouth and nose when coughing and sneezing, thoroughly cooking meat and eggs. Avoid
+                    close contact with anyone showing symptoms of respiratory illness such as coughing and sneezing.</p>
+            </div>
+            <div class="col-12 col-lg-6">
+                <div class="rt1">
+                    <ul style="display: block;">
+                        <li>What you need to know</li><br>
+                        <a href="#spread">
+                            <li><span>How coronavirus is spread</span>
+                                <svg style="margin-left: 144px; width: 0.875em; height: 1em;"
+                                    class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true"
+                                    focusable="false" data-prefix="far" data-icon="long-arrow-right" role="img"
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                    <path fill="currentColor"
+                                        d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                                    </path>
+                                </svg><!-- <i class="far fa-long-arrow-right"></i> -->
+                            </li>
+                        </a>
+                        <a href="#symptoms">
+                            <li><span>Symptoms of coronavirus</span>
+                                <svg style="margin-left: 150px; width: 0.875em; height: 1em;"
+                                    class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true"
+                                    focusable="false" data-prefix="far" data-icon="long-arrow-right" role="img"
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                    <path fill="currentColor"
+                                        d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                                    </path>
+                                </svg><!-- <i class="far fa-long-arrow-right"></i> -->
+                            </li>
+                        </a>
+                        <a href="#protect">
+                            <li><span>How to protect yourself</span>
+                                <svg style="margin-left: 169px; width: 0.875em; height: 1em;"
+                                    class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true"
+                                    focusable="false" data-prefix="far" data-icon="long-arrow-right" role="img"
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                    <path fill="currentColor"
+                                        d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                                    </path>
+                                </svg><!-- <i class="far fa-long-arrow-right"></i> -->
+                            </li>
+                        </a>
+                        <a href="#treatment">
+                            <li><span>Treatment for coronavirus</span>
+                                <svg style="margin-left: 150px; width: 0.875em; height: 1em;"
+                                    class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true"
+                                    focusable="false" data-prefix="far" data-icon="long-arrow-right" role="img"
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                    <path fill="currentColor"
+                                        d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                                    </path>
+                                </svg><!-- <i class="far fa-long-arrow-right"></i> -->
+                            </li>
+                        </a>
+                        <a href="#FAQ">
+                            <li><span>Myth-Busters of coronavirus</span>
+                                <svg style=" margin-left: 132px; width: 0.875em; height: 1em;"
+                                    class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true"
+                                    focusable="false" data-prefix="far" data-icon="long-arrow-right" role="img"
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                    <path fill="currentColor"
+                                        d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                                    </path>
+                                </svg><!-- <i class="far fa-long-arrow-right"></i> -->
+                            </li>
+                        </a>
+                        <a href="#FAQ">
+                            <li><span>Questions &amp; answers</span>
+                                <svg style=" margin-left: 184px; width: 0.875em; height: 1em;"
+                                    class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true"
+                                    focusable="false" data-prefix="far" data-icon="long-arrow-right" role="img"
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                    <path fill="currentColor"
+                                        d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                                    </path>
+                                </svg><!-- <i class="far fa-long-arrow-right"></i> -->
+                            </li>
+                        </a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="spread section" id="spread">
+        <div class="container AboSec2">
+            <div id="symptoms" style="text-align: center; margin: auto;">
+                <h5
+                    style="font-weight: 600; color: #2a81ea; font-size: 18px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 7px;">
+                    HOW CORONAVIRUS IS SPREAD</h5><br>
+                <h2
+                    style="color: #50658e; font-size: 42px; font-family: 'Oswald', sans-serif; font-weight: 900; text-transform: uppercase; margin-bottom: 25px;">
+                    TRANSMISSION OF COVID-19</h2><br>
+                <P style="width:50%; text-align: center; margin: auto;">Because it's a new illness, we do not know
+                    exactly how coronavirus spreads from person to person. Similar viruses are spread in cough droplets.
+                </P>
+            </div>
+            <br><br><br>
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-12 col-md-6 col-lg-4" style="justify-items: center;">
+                    <div class="card h-100 shadow">
+                        <img src="imgs/spread-a.png" class="card-img-top border-bottom" alt="">
+                        <div class="card-body">
+                            <h5>Person-to-person spread as close contact with infected</h5>
+                            <p>
+                                The coronavirus is thought to spread mainly from person to person.
+                                This can happen between people who are in close contact with one another.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" style="justify-items: center;">
+                    <div class="card h-100 shadow">
+                        <img src="imgs/spread-b.png" class="card-img-top border-bottom" alt="">
+                        <div class="card-body">
+                            <h5>Person-to-person spread as close contact with infected</h5>
+                            <p>
+                                The coronavirus is thought to spread mainly from person to person.
+                                This can happen between people who are in close contact with one another.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" style="justify-items: center;">
+                    <div class="card h-100 shadow">
+                        <img src="imgs/spread-c.png" class="card-img-top border-bottom" alt="">
+                        <div class="card-body">
+                            <h5>Person-to-person spread as close contact with infected</h5>
+                            <p>
+                                The coronavirus is thought to spread mainly from person to person.
+                                This can happen between people who are in close contact with one another.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <br><br><br><br><br>
+            <div style="text-align: center; margin: auto;">
+                <a href="#FAQ">
+                    <button class="px-5 py-2"
+                        style="color: aliceblue; background-color: #2a81ea; font-size: 16px; border: 0px; border-radius: 25px;"><svg
+                            style="width: .875em;" class="svg-inline--fa fa-question-square fa-w-14" aria-hidden="true"
+                            focusable="false" data-prefix="far" data-icon="question-square" role="img"
+                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                            <path fill="currentColor"
+                                d="M448 80v352c0 26.51-21.49 48-48 48H48c-26.51 0-48-21.49-48-48V80c0-26.51 21.49-48 48-48h352c26.51 0 48 21.49 48 48zm-48 346V86a6 6 0 0 0-6-6H54a6 6 0 0 0-6 6v340a6 6 0 0 0 6 6h340a6 6 0 0 0 6-6zm-68.756-225.2c0 67.052-72.421 68.084-72.421 92.863V300c0 6.627-5.373 12-12 12h-45.647c-6.627 0-12-5.373-12-12v-8.659c0-35.745 27.1-50.034 47.579-61.516 17.561-9.845 28.324-16.541 28.324-29.579 0-17.246-21.999-28.693-39.784-28.693-23.189 0-33.894 10.977-48.942 29.969-4.057 5.12-11.46 6.071-16.666 2.124l-27.824-21.098c-5.107-3.872-6.251-11.066-2.644-16.363C152.846 131.491 182.94 112 229.794 112c49.071 0 101.45 38.304 101.45 88.8zM266 368c0 23.159-18.841 42-42 42s-42-18.841-42-42 18.841-42 42-42 42 18.841 42 42z">
+                            </path>
+                        </svg><!-- <i class="far fa-question-square"></i> --> Have question about
+                        spreading?</button>
+                </a>
+            </div>
+        </div>
+    </div>
+    <br><br><br>
+    <div class="container">
+        <div>
+            <div class="SymText" style="text-align: center;">
+                <h5>WHAT ARE THE SYMPTOMS OF COVID-19?</h5>
+                <H2>SYMPTOMS OF CORONAVIRUS</H2>
+                <p style="width: 60%; margin: auto;">The most common symptoms of COVID-19 are fever, tiredness, and dry
+                    cough. Some patients may have aches and pains, nasal congestion, runny nose, sore throat or
+                    diarrhea. These symptoms are usually mild and begin gradually. Also the symptoms may appear 2-14
+                    days after exposure.</p>
+            </div>
+            <br><br><br><br>
+            <div class="cards" style="display: flex;">
+
+                <div class="card"
+                    style="border-radius: 5px; height:fit-content; width: 24em; box-shadow: 0px 5px 40px 0px rgb(80 101 142 / 20%);">
+                    <div style="width: 80px; position: absolute; z-index:8; top: -18%; right: 10%;">
+                        <img style="width: 100%;
+                            border-radius: 50%;" src="imgs/symptom-a.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <br><br>
+                        <h3 style="color :#2a81ea; margin-bottom: 10px; font-size: 16px; font-weight: 600;">Fever</h3>
+
+                        <p>
+                            <span style="font-weight: 600;">
+                                High Fever
+                            </span>
+                            – this means you feel hot to touch on your chest or back (you do not need to measure your
+                            temperature). It is a common sign and also may appear in 2-10 days if you affected.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card"
+                    style="border-radius: 5px; height:fit-content; width: 24em; box-shadow: 0px 5px 40px 0px rgb(80 101 142 / 20%);">
+                    <div style="width: 80px; position: absolute; z-index:8; top: -18%; right: 10%;">
+                        <img style="width: 100%;
+                        border-radius: 50%;" src="imgs/symptom-b.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <br><br>
+                        <h3 style="color :#2a81ea; margin-bottom: 10px; font-size: 16px; font-weight: 600;">Cough</h3>
+
+                        <p>
+                            <span style="font-weight: 600;">
+                                Continuous cough
+                            </span>
+                            – this means coughing a lot for more than an hour, or 3 or more coughing episodes in 24
+                            hours (if you usually have a cough, it may be worse than usual).
+                        </p>
+                    </div>
+                </div>
+                <div class="card"
+                    style="border-radius: 5px; width: 24em; box-shadow: 0px 5px 40px 0px rgb(80 101 142 / 20%);">
+                    <div style="width: 80px; position: absolute; z-index:8; top: -18%; right: 10%;">
+                        <img style="width: 100%;
+                        border-radius: 50%;" src="imgs/symptom-c.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <br><br>
+                        <h3 style="color :#2a81ea; margin-bottom: 10px; font-size: 16px; font-weight: 600;">Shortness of
+                            breath</h3>
+
+                        <p>
+                            <span style="font-weight: 600;">
+                                Difficulty breathing
+                            </span>
+                            – Around 1 out of every 6 people who gets COVID-19 becomes seriously ill and develops
+                            difficulty breathing or shortness of breath.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <br><br><br><br><br>
+            <div class="row">
+                <div class="col-12 col-lg-6">
+                    <svg style="width: 5%; margin-bottom: 30px; margin-right: 20px; color: #2a81ea;"
+                        class="svg-inline--fa fa-exclamation-triangle fa-w-18" aria-hidden="true" focusable="false"
+                        data-prefix="fas" data-icon="exclamation-triangle" role="img" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 576 512" data-fa-i2svg="">
+                        <path fill="currentColor"
+                            d="M569.517 440.013C587.975 472.007 564.806 512 527.94 512H48.054c-36.937 0-59.999-40.055-41.577-71.987L246.423 23.985c18.467-32.009 64.72-31.951 83.154 0l239.94 416.028zM288 354c-25.405 0-46 20.595-46 46s20.595 46 46 46 46-20.595 46-46-20.595-46-46-46zm-43.673-165.346l7.418 136c.347 6.364 5.609 11.346 11.982 11.346h48.546c6.373 0 11.635-4.982 11.982-11.346l7.418-136c.375-6.874-5.098-12.654-11.982-12.654h-63.383c-6.884 0-12.356 5.78-11.981 12.654z">
+                        </path>
+                    </svg>
+                    <p>
+                        <span style="color: #2a81ea; font-weight: 600;">Stay at home and call your doctor:</span>
+                        If you think you have been exposed to COVID-19 and develop a fever and any symptoms, such as
+                        cough
+                        or difficulty breathing, call your healthcare provider as soon as possible for medical advice.
+                    </p>
+                </div>
+                <a class="col-12 col-lg-6" href="#FAQ"
+                    style="margin: auto; display: flex; justify-content: center; text-decoration: none;">
+                    <button class="px-5 py-2"
+                        style="color: aliceblue; background-color: #2a81ea; font-size: 16px; border: 0px; border-radius: 25px;"><svg
+                            style="width: .875em;" class="svg-inline--fa fa-question-square fa-w-14" aria-hidden="true"
+                            focusable="false" data-prefix="far" data-icon="question-square" role="img"
+                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                            <path fill="currentColor"
+                                d="M448 80v352c0 26.51-21.49 48-48 48H48c-26.51 0-48-21.49-48-48V80c0-26.51 21.49-48 48-48h352c26.51 0 48 21.49 48 48zm-48 346V86a6 6 0 0 0-6-6H54a6 6 0 0 0-6 6v340a6 6 0 0 0 6 6h340a6 6 0 0 0 6-6zm-68.756-225.2c0 67.052-72.421 68.084-72.421 92.863V300c0 6.627-5.373 12-12 12h-45.647c-6.627 0-12-5.373-12-12v-8.659c0-35.745 27.1-50.034 47.579-61.516 17.561-9.845 28.324-16.541 28.324-29.579 0-17.246-21.999-28.693-39.784-28.693-23.189 0-33.894 10.977-48.942 29.969-4.057 5.12-11.46 6.071-16.666 2.124l-27.824-21.098c-5.107-3.872-6.251-11.066-2.644-16.363C152.846 131.491 182.94 112 229.794 112c49.071 0 101.45 38.304 101.45 88.8zM266 368c0 23.159-18.841 42-42 42s-42-18.841-42-42 18.841-42 42-42 42 18.841 42 42z">
+                            </path>
+                        </svg><!-- <i class="far fa-question-square"></i> --> Have question about
+                        spreading?</button>
+                </a>
+            </div>
+        </div>
+        <br><br>
+    </div>
+    <br><br><br>
+    <div style="background-color: #f7f9fe;">
+        <br><br><br><br>
+        <div class="container">
+            <div id="prevention" style="text-align: center;">
+                <h5 style="color: #2a81ea; font-size: 18px; font-weight: 600;">HOW TO PROTECT YOURSELF?</h5>
+                <h1 style="font-family: 'Oswald', sans-serif; ">PREVENTION & ADVICE</h1><br>
+                <p style="margin: auto; width: 60%;">There is currently no vaccine to prevent coronavirus disease 2019
+                    (COVID-19). <span style="font-weight: 600;"> The best way to prevent illness is to avoid being
+                        exposed to this virus.</span> Stay aware of the latest information on the COVID-19 outbreak,
+                    available on the WHO website and through your national and local public health authority.</p>
+
+                <div class="cards row" style="background-color: transparent; margin-top: 150px;">
+
+                    <div class="card col-12 col-md-6 col-lg-2 mb-5 align-items-center"
+                        style="border: 0px; background-color: #f7f9fe;">
+                        <div class="mb-4" style="width: 120px;">
+                            <img style="width: 100%;
+                            border-radius: 50%;" src="imgs/advice-a.png" alt="">
+                        </div>
+                        <div>
+                            <h3 style=" margin-bottom: 10px; font-size: 16px; font-weight: 600;">Wash your hands
+                                frequently
+                            </h3>
+
+                            <p style="width: 90%; margin: auto;">
+                                Regularly and thoroughly clean your hands with an alcohol-based hand rub or wash them
+                                with soap and water for at least 20 seconds.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card col-12 col-md-6 col-lg-2 mb-5 align-items-center"
+                        style="border: 0px; background-color: #f7f9fe;">
+                        <div class="mb-4" style="width: 120px; ">
+                            <img style="width: 100%;
+                            border-radius: 50%;" src="imgs/advice-b.png" alt="">
+                        </div>
+                        <div>
+                            <h3 style=" margin-bottom: 10px; font-size: 16px; font-weight: 600;">Maintain social
+                                distancing
+                            </h3>
+
+                            <p style="width: 90%; margin: auto;">
+                                Maintain at least 1 metre (3 feet) distance between yourself & anyone who is coughing or
+                                sneezing. If you are too close, get chance to infected.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card col-12 col-md-6 col-lg-2 mb-5 align-items-center"
+                        style="border: 0px; background-color: #f7f9fe;">
+                        <div class="mb-4" style="width: 120px;">
+                            <img style="width: 100%;
+                            border-radius: 50%;" src="imgs/advice-c.png" alt="">
+                        </div>
+                        <div>
+                            <h3 style=" margin-bottom: 10px; font-size: 16px; font-weight: 600;">Avoid touching face
+                            </h3>
+
+                            <p style="width: 90%; margin: auto;">
+                                Hands touch many surfaces and can pick up viruses. So, hands can transfer the virus to
+                                your eyes, nose or mouth and can make you sick.</p>
+                        </div>
+                    </div>
+                    <div class="card col-12 col-md-6 col-lg-2 mb-5 align-items-center"
+                        style="border: 0px; background-color: #f7f9fe;">
+                        <div class="mb-4" style="width: 120px; ">
+                            <img style="width: 100%;
+                            border-radius: 50%;" src="imgs/advice-d.png" alt="">
+                        </div>
+                        <div>
+                            <h3 style="margin-bottom: 10px; font-size: 16px; font-weight: 600;">Practice respiratory
+                                hygiene
+                            </h3>
+
+                            <p style="width: 90%; margin: auto;">
+                                Maintain good respiratory hygiene as covering your mouth & nose with your bent elbow or
+                                tissue when cough or sneeze.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <br>
+                <div>
+                    <button
+                        style=" margin: auto; margin-bottom: 20px; width: 25%; color: aliceblue; background-color: #2a81ea; font-size: 16px; border: 0px; padding: 10px; min-height: 5vh; border-radius: 25px;">Check
+                        how you wash hand <svg style="width: .875em;" class="svg-inline--fa fa-long-arrow-right fa-w-14"
+                            aria-hidden="true" focusable="false" data-prefix="far" data-icon="long-arrow-right"
+                            role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                            <path fill="currentColor"
+                                d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                            </path>
+                        </svg></button>
+                    <a href="">
+                        <p style="color: #2a81ea;">Q&A on Coronavirus
+                            <svg style="margin-left: 20px; width: 0.875em; vertical-align: -2.2em; margin-bottom: 30px; margin-right: 20px; "
+                                class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true" focusable="false"
+                                data-prefix="far" data-icon="long-arrow-right" role="img"
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                                <path fill="currentColor"
+                                    d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z">
+                                </path>
+                            </svg>
+                        </p>
+                    </a>
+                </div>
+                <br><br><br>
+                <div
+                    class="row"
+                    style="background-color:#ffffff; box-shadow: 0px 5px 40px 0px rgb(80 101 142 / 20%); padding-top: 1px; justify-content: center; align-items: center;">
+                    <div class="col-12 col-lg-6" style="width: 350px;">
+                        <img style="width: 90%; text-align: center; margin-top: 50px; margin-right: 100px;"
+                            src="imgs/steps.png" alt="">
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div
+                            style="width: 85%; display: block; text-align: left; margin-top: 40px; margin-left: 40px ;">
+                            <h1 style="text-align: left; ">Take steps to protect others</h1>
+                            <br><br>
+                            <ul style="list-style: none;
+                            margin-left: 0; display: block;">
+                                <li>
+                                    <div style="display: flex;">
+                                        <div>
+                                            <svg style=" margin-right: 10px; color: green; width: 1.2em; vertical-align: -.2em;"
+                                                class="svg-inline--fa fa-check-circle fa-w-16" aria-hidden="true"
+                                                focusable="false" data-prefix="fas" data-icon="check-circle" role="img"
+                                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                                data-fa-i2svg="">
+                                                <path fill="currentColor"
+                                                    d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <span style="font-weight: 600;">Stay home if you’re sick</span>
+                                            – Stay home if you are sick, except to get medical care.
+                                        </div>
+                                    </div>
+                                </li>
+                                <br>
+                                <li>
+                                    <div style="display: flex;">
+                                        <div>
+                                            <svg style=" margin-right: 10px; color: green; width: 1.2em; vertical-align: -.2em;"
+                                                class="svg-inline--fa fa-check-circle fa-w-16" aria-hidden="true"
+                                                focusable="false" data-prefix="fas" data-icon="check-circle" role="img"
+                                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                                data-fa-i2svg="">
+                                                <path fill="currentColor"
+                                                    d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <span style="font-weight: 600;">Cover your mouth and nose</span>
+                                            – with a tissue when you cough or sneeze (throw used tissues in the trash)
+                                            or use the inside of your elbow.
+                                        </div>
+                                    </div>
+                                </li>
+                                <br>
+                                <li>
+                                    <div style="display: flex;">
+                                        <div>
+                                            <svg style=" margin-right: 10px; color: green; width: 1.2em; vertical-align: -.2em;"
+                                                class="svg-inline--fa fa-check-circle fa-w-16" aria-hidden="true"
+                                                focusable="false" data-prefix="fas" data-icon="check-circle" role="img"
+                                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                                data-fa-i2svg="">
+                                                <path fill="currentColor"
+                                                    d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <span style="font-weight: 600;">Wear a facemask if you are sick</span>
+                                            – You should wear a facemask when you are around other people (e.g., sharing
+                                            a room or vehicle) and before you enter a healthcare provider’s
+                                        </div>
+                                    </div>
+                                </li>
+                                <br>
+                                <li>
+                                    <div style="display: flex;">
+                                        <div>
+                                            <svg style=" margin-right: 10px; color: green; width: 1.2em; vertical-align: -.2em;"
+                                                class="svg-inline--fa fa-check-circle fa-w-16" aria-hidden="true"
+                                                focusable="false" data-prefix="fas" data-icon="check-circle" role="img"
+                                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                                data-fa-i2svg="">
+                                                <path fill="currentColor"
+                                                    d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <span style="font-weight: 600;">Clean AND disinfect frequently touched
+                                                surfaces daily</span>
+                                            This includes phones, tables, light switches, doorknobs, countertops,
+                                            handles, desks, toilets, faucets, and sinks.
+                                        </div>
+                                    </div>
+                                </li>
+                                <br>
+                                <li>
+                                    <div style="display: flex;">
+                                        <div>
+                                            <svg style=" margin-right: 10px; color: green; width: 1.2em; vertical-align: -.2em;"
+                                                class="svg-inline--fa fa-check-circle fa-w-16" aria-hidden="true"
+                                                focusable="false" data-prefix="fas" data-icon="check-circle" role="img"
+                                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                                data-fa-i2svg="">
+                                                <path fill="currentColor"
+                                                    d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <span style="font-weight: 600;">Clean the dirty surfaces</span>
+                                            – Use detergent or soap and water prior to disinfection.
+                                        </div>
+                                    </div>
+                                </li>
+                                <br>
+                                <li>
+                                    <div style="display: flex;">
+                                        <div>
+                                            <svg style=" margin-right: 10px; color: green; width: 1.2em; vertical-align: -.2em;"
+                                                class="svg-inline--fa fa-check-circle fa-w-16" aria-hidden="true"
+                                                focusable="false" data-prefix="fas" data-icon="check-circle" role="img"
+                                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                                data-fa-i2svg="">
+                                                <path fill="currentColor"
+                                                    d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <span style="font-weight: 600;">Stay informed about the local COVID-19
+                                                situation</span>
+                                            – Get up-to-date information about local COVID-19 activity from public
+                                            health officials.
+                                        </div>
+                                    </div>
+                                </li>
+                                <br>
+                                <li>
+                                    <div style="display: flex;">
+                                        <div>
+                                            <svg style=" margin-right: 10px; color: green; width: 1.2em; vertical-align: -.2em;"
+                                                class="svg-inline--fa fa-check-circle fa-w-16" aria-hidden="true"
+                                                focusable="false" data-prefix="fas" data-icon="check-circle" role="img"
+                                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                                data-fa-i2svg="">
+                                                <path fill="currentColor"
+                                                    d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <span style="font-weight: 600;">Dedicated, lined trash can</span>
+                                            – If possible, dedicate a lined trash can for the ill person. Use gloves
+                                            when removing garbage bags, and handling & disposing of trash.
+                                        </div>
+                                    </div>
+                                </li>
+                                <br>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <br><br><br>
+                <!-- <div>
+                    <div>
+                        <h1 style="font-weight: 600;">Follow steps to wash hands</h1>
+                        <br>
+                        <a href="" style="color: #2a81ea;">
+                            <h4 style="font-weight: 600;" >why do i need wash hand 
+                                <span>
+                                    <svg style="width: .875em; margin-left: 10px;" class="svg-inline--fa fa-long-arrow-right fa-w-14" aria-hidden="true" focusable="false" data-prefix="far" data-icon="long-arrow-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M295.515 115.716l-19.626 19.626c-4.753 4.753-4.675 12.484.173 17.14L356.78 230H12c-6.627 0-12 5.373-12 12v28c0 6.627 5.373 12 12 12h344.78l-80.717 77.518c-4.849 4.656-4.927 12.387-.173 17.14l19.626 19.626c4.686 4.686 12.284 4.686 16.971 0l131.799-131.799c4.686-4.686 4.686-12.284 0-16.971L312.485 115.716c-4.686-4.686-12.284-4.686-16.97 0z"></path></svg>
+                                </span>
+                            </h4>
+                        </a>
+                    </div>
+                    <div class="row">
+                        <div class="col-2">
+                            <img src="" alt="">
+                        </div>
+                        <div class="col-2"></div>
+                        <div class="col-2"></div>
+                        <div class="col-2"></div>
+                        <div class="col-2"></div>
+                        <div class="col-2"></div>
+                    </div>
+                </div> -->
+
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+<script>
+    let apiUrl = "https://api.api-ninjas.com/v1/covid19?date=2022-01-01";
+
+    fetch(apiUrl, {
+        method: 'GET',
+        headers: {
+            'X-Api-Key': 'UqCZdLrE6Qe5S4bl5M7LlNBoLnmG5JZzU7NxYZMu'
+        }
+    })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! Status: ${response.status}`);
+            }
+            return response.json(); // ✅ wait for JSON
+        })
+        .then(data => {
+            let a = 0
+            const countries = data.map(i => a += i.cases.total)
+            console.log('Success:', a); // ✅ real data
+            document.getElementById("casesNumber").innerHTML = a.toLocaleString();
+
+            console.log(data)
+
+        })
+        .catch(error => {
+            console.error('Error:', error);
+        });
+</script>
+
+</html>

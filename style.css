@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    outline: none;
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-image: url(shape-a.png);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    margin-top: 20px;
+    position: relative;
+}
+
+/* ================= NAVBAR ================= */
+ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding-left: 0;
+    flex-wrap: wrap;
+}
+
+ul li a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    color: #464572;
+}
+
+ul li a:hover {
+    color: #2a81ea;
+}
+
+ul button {
+    color: #fff;
+    background-color: #2a81ea;
+    border-radius: 20px;
+    padding: 8px 20px;
+    border: none;
+}
+
+/* ================= BUTTONS ================= */
+#btnProt {
+    background-color: #2a81ea;
+    border-radius: 25px;
+    width: 100%;
+    font-size: 18px;
+    color: #fff;
+    border: none;
+    height: 50px;
+}
+
+#btnAbo {
+    font-size: 18px;
+    color: #2a81ea;
+    border: none;
+    background: none;
+}
+
+/* ================= NUMBERS ================= */
+.nnum {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+}
+
+.pnum {
+    font-size: 22px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+/* ================= ABOUT SECTION ================= */
+.AboSec1 {
+    padding: 80px 0;
+}
+
+.rt1 {
+    margin: auto;
+    max-width: 100%;
+}
+
+.rt1 ul {
+    border: 1px solid #e7e8ff;
+    box-shadow: 0px 5px 40px 0px rgb(80 101 142 / 8%);
+}
+
+.rt1 ul li {
+    border-bottom: 1px solid #e7e8ff;
+    padding: 15px 20px;
+    font-size: 16px;
+    color: #464572;
+}
+
+/* ================= SPREAD SECTION ================= */
+.spread {
+    padding: 80px 0;
+    background-color: #F7F9FE;
+}
+
+/* ================= CARDS ================= */
+.cards {
+    /* display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center; */
+    justify-content: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* ================= IMAGES ================= */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+    ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    h1, h2, h3, h4, h5, p {
+        text-align: center;
+    }
+
+    .rt1 {
+        margin-top: 30px;
+    }
+}
